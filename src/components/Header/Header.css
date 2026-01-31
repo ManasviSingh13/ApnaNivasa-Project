@@ -1,0 +1,99 @@
+/* ================= HEADER WRAPPER ================= */
+
+.h-wrapper {
+  z-index: 99;
+  position: sticky;
+  top: 0;
+}
+
+/* ================= HEADER CONTAINER ================= */
+
+.h-container {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: var(--secondary);
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= LOGO (Apna Nivasa) ================= */
+
+.logo-text {
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: var(--secondary);
+  cursor: pointer;
+}
+
+.logo-text span {
+  color: #4066ff; /* highlight Nivasa */
+}
+
+.logo-text:hover {
+  opacity: 0.9;
+}
+
+/* ================= MENU ================= */
+
+.h-menu {
+  gap: 2rem;
+}
+
+.h-menu > *:hover {
+  cursor: pointer;
+}
+
+/* Active nav link */
+.h-menu .active {
+  color: #4066ff;
+}
+
+/* ================= BUTTON ================= */
+
+.button {
+  background-color: #4066ff;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.button:hover {
+  background-color: #3454d1;
+}
+
+/* ================= MENU ICON ================= */
+
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .h-menu {
+    color: var(--black);
+    position: absolute;
+    gap: 2rem;
+    font-weight: 500;
+    flex-direction: column;
+    right: 4rem;
+    top: 3rem;
+    background: white;
+    display: flex;
+    border-radius: 10px;
+    transition: all 200ms ease;
+    align-items: flex-start;
+    padding: 3rem;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.05);
+  }
+}
